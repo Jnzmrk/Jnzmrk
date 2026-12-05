@@ -1,8 +1,5 @@
 # Hi there, I'm Jenzo Mark S. Abilar
 
-<p align="center">
-  <img src="C:\Users\jmabi\Downloads\Telegram Desktop" width="200" alt="Formal Photo">
-</p>
 
 ##  About Me
 I am **Jenzo Mark S. Abilar**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program.
