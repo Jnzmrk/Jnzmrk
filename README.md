@@ -13,7 +13,7 @@ I am **Jenzo Mark S. Abilar**, with a flair for coding and database management s
 
 ---
 
-## 📜 Certifications
+## Certifications
 - [NoSQL and DBaaS 101](https://courses.cognitiveclass.ai/certificates/48a9ec6296234e9bbb8fd6dd54a6d84b)
 - [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=A559E95025E4735C3C4C7568E039DF92C045B42CA9CFF0FDD1197BE6BE3C0D6D)
 
