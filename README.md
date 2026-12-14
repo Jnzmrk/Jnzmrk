@@ -22,6 +22,7 @@ I am **Jenzo Mark S. Abilar**, with a flair for coding and database management s
 ##  Skill Sets
 
 ### Programming
+- Python
 - Java
 - JavaScript
 
