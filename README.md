@@ -2,9 +2,13 @@
 
 
 ##  About Me
-I am **Jenzo Mark S. Abilar**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program.
 
----
+My journey in tech started when I took up **BS Information Technology**, 
+
+I like a good challenge. When a problem is complicated, I enjoy picking it apart, figuring out what's really going on, and working toward a solution that's clean and makes sense. There's something satisfying about seeing messy code or disorganized data finally come together and work the way it should.
+
+I'm still learning as I go, and I'm excited to keep building my skills and creating things that are useful to people.
+
 
 ## Education
 ### Bachelor of Science in Information Technology
